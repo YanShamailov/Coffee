@@ -1,5 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
 body {
     margin: 0;
+    font-family: 'Raleway', sans-serif;
+    background-color: whitesmoke;
 }
 
 .header {
@@ -9,13 +13,35 @@ body {
     background-position: center center;
     width: 100%;
     height: 400px;
-    text-align: center;
 }
 
 .header-title {
-    margin: 0;
-    padding-top: 20px;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 64px;
-    color: green;
+    font-family: 'Covered+By+Your+Grace', cursive;
+    font-size: 100px;
+    color: #2B1810BF;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 700;
+    background-color: #aa8eb8;
+}
+
+
+.main > div > p {
+    font-size: 1.25em;
+    font-weight: 500;
+    color: #454;
+    text-align: justify;
+    text-indent: 32px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.main > div > a {
+    font-size: 1.25em;
+    font-weight: 600;
+    color: #214e34;
+    text-decoration: none;
+    letter-spacing: 2px;
 }
